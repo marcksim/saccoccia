@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "the saccoccia total, a money amount read from a file updated hourly", "asked": "none", "theme": null, "manner": null, "play": false, "build": "rates",
+ "ideas": [
+  {"name": "Big total", "body": "count: label then the total as a large number", "move": "digits", "holds": "digits show the total", "own": false, "ground": "#0F5C4A #7FE0C0 #0B3D31 #E8FFF6", "rows": "none", "fit": 5, "calm": true},
+  {"name": "Pocket tag", "body": "count: total on a price tag shape", "move": "tag", "holds": "tag holds the total", "own": false, "ground": "#FFF4D6 #E0A100 #3A2A00 #2B2310", "rows": "none", "fit": 4, "calm": false},
+  {"name": "Coin symbol", "body": "count: a large flat coin beside the number", "move": "symbol", "holds": "number is the total", "own": false, "ground": "#1A2A55 #FFC94D #0F1A38 #E6ECFF", "rows": "none", "fit": 4, "calm": false},
+  {"name": "Level bar", "body": "level: total as a bar", "move": "level", "holds": "bar shows total vs a round goal", "own": false, "ground": "#F2EEFF #6B4EFF #1C1640 #2A2260", "rows": "none", "fit": 2, "calm": false}
+ ]}

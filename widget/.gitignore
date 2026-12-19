@@ -1,0 +1,6 @@
+# Output of the widget checker: not source
+*
+!.gitignore
+!widget.js
+!widget.json
+!look.json
